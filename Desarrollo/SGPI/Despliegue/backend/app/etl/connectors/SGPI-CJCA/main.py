@@ -92,3 +92,10 @@ def trigger_vrip_sync(
         "ejecutado_por": x_user_id if x_user_id else "SISTEMA (Cron / Background)",
         "timestamp": datetime.now().isoformat(),
     }
+
+@app.get("/")
+def root():
+    return {
+        "status": "ok",
+        "message": "SGPI backend running :D"
+    }
